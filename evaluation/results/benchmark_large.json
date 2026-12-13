@@ -1,0 +1,26 @@
+{
+  "ocr_workers": 4,
+  "ocr_dpi": 300,
+  "results": [
+    {
+      "label": "digital PDF, 1000 pages",
+      "pages": 1000,
+      "invoices_expected": 500,
+      "invoices_found": 500,
+      "invoices_fully_correct": 500,
+      "parse_seconds": 0.16,
+      "total_seconds": 0.3,
+      "pages_per_second": 3353.8
+    },
+    {
+      "label": "scanned PDF, 40 pages (OCR)",
+      "pages": 40,
+      "invoices_expected": 40,
+      "invoices_found": 40,
+      "invoices_fully_correct": 36,
+      "parse_seconds": 7.24,
+      "total_seconds": 7.25,
+      "pages_per_second": 5.5
+    }
+  ]
+}

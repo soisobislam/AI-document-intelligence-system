@@ -1,0 +1,2 @@
+# Local embedding model for semantic search (CPU build of torch is installed by the Dockerfile).
+sentence-transformers==6.3.0

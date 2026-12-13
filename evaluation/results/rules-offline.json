@@ -1,0 +1,572 @@
+{
+  "label": "rules-offline",
+  "llm_provider": "none (rule-based)",
+  "files": 51,
+  "invoices_expected": 66,
+  "document_success_rate": 1.0,
+  "document_failure_rate": 0.0,
+  "corrupted_files_rejected": "3/3",
+  "overall_field_accuracy": 0.9848,
+  "field_accuracy": {
+    "invoice_number": 0.9394,
+    "invoice_date": 1.0,
+    "supplier_name": 0.9848,
+    "customer_name": 0.9697,
+    "subtotal": 1.0,
+    "tax": 1.0,
+    "total": 0.9848,
+    "currency": 1.0
+  },
+  "line_items_exact_match": 1.0,
+  "validation": {
+    "injected_total_errors_detected": "3/3",
+    "clean_invoices_flagged_with_errors": "1/63"
+  },
+  "processing_seconds": {
+    "mean": 0.162,
+    "median": 0.005,
+    "p95": 0.458,
+    "max": 0.511,
+    "total": 8.25
+  },
+  "by_category": {
+    "digital_pdf": {
+      "files": 15,
+      "field_accuracy": 1.0,
+      "line_items_exact": 1.0,
+      "mean_seconds": 0.002
+    },
+    "digital_pdf_multi": {
+      "files": 1,
+      "field_accuracy": 1.0,
+      "line_items_exact": 1.0,
+      "mean_seconds": 0.004
+    },
+    "scanned_png": {
+      "files": 9,
+      "field_accuracy": 0.9444,
+      "line_items_exact": 1.0,
+      "mean_seconds": 0.364
+    },
+    "scanned_jpg": {
+      "files": 6,
+      "field_accuracy": 0.9375,
+      "line_items_exact": 1.0,
+      "mean_seconds": 0.32
+    },
+    "scanned_tiff": {
+      "files": 3,
+      "field_accuracy": 1.0,
+      "line_items_exact": 1.0,
+      "mean_seconds": 0.334
+    },
+    "scanned_pdf": {
+      "files": 4,
+      "field_accuracy": 0.9688,
+      "line_items_exact": 1.0,
+      "mean_seconds": 0.478
+    },
+    "xlsx_single": {
+      "files": 4,
+      "field_accuracy": 1.0,
+      "line_items_exact": 1.0,
+      "mean_seconds": 0.017
+    },
+    "xlsx_register": {
+      "files": 1,
+      "field_accuracy": 1.0,
+      "line_items_exact": 1.0,
+      "mean_seconds": 0.005
+    },
+    "xls_register": {
+      "files": 1,
+      "field_accuracy": 1.0,
+      "line_items_exact": 1.0,
+      "mean_seconds": 0.01
+    },
+    "csv_single": {
+      "files": 3,
+      "field_accuracy": 1.0,
+      "line_items_exact": 1.0,
+      "mean_seconds": 0.001
+    },
+    "csv_register": {
+      "files": 1,
+      "field_accuracy": 1.0,
+      "line_items_exact": 1.0,
+      "mean_seconds": 0.001
+    },
+    "corrupted": {
+      "files": 3,
+      "field_accuracy": null,
+      "line_items_exact": null,
+      "mean_seconds": 0.005
+    }
+  },
+  "per_file": [
+    {
+      "file": "digital_00.pdf",
+      "category": "digital_pdf",
+      "seconds": 0.005,
+      "error": null,
+      "fields": {},
+      "outcome": "ok"
+    },
+    {
+      "file": "digital_01.pdf",
+      "category": "digital_pdf",
+      "seconds": 0.002,
+      "error": null,
+      "fields": {},
+      "outcome": "ok"
+    },
+    {
+      "file": "digital_02.pdf",
+      "category": "digital_pdf",
+      "seconds": 0.002,
+      "error": null,
+      "fields": {},
+      "outcome": "ok"
+    },
+    {
+      "file": "digital_03.pdf",
+      "category": "digital_pdf",
+      "seconds": 0.002,
+      "error": null,
+      "fields": {},
+      "outcome": "ok"
+    },
+    {
+      "file": "digital_04.pdf",
+      "category": "digital_pdf",
+      "seconds": 0.002,
+      "error": null,
+      "fields": {},
+      "outcome": "ok"
+    },
+    {
+      "file": "digital_05.pdf",
+      "category": "digital_pdf",
+      "seconds": 0.002,
+      "error": null,
+      "fields": {},
+      "outcome": "ok"
+    },
+    {
+      "file": "digital_06.pdf",
+      "category": "digital_pdf",
+      "seconds": 0.002,
+      "error": null,
+      "fields": {},
+      "outcome": "ok"
+    },
+    {
+      "file": "digital_07.pdf",
+      "category": "digital_pdf",
+      "seconds": 0.002,
+      "error": null,
+      "fields": {},
+      "outcome": "ok"
+    },
+    {
+      "file": "digital_08.pdf",
+      "category": "digital_pdf",
+      "seconds": 0.002,
+      "error": null,
+      "fields": {},
+      "outcome": "ok"
+    },
+    {
+      "file": "digital_09.pdf",
+      "category": "digital_pdf",
+      "seconds": 0.002,
+      "error": null,
+      "fields": {},
+      "outcome": "ok"
+    },
+    {
+      "file": "digital_10.pdf",
+      "category": "digital_pdf",
+      "seconds": 0.002,
+      "error": null,
+      "fields": {},
+      "outcome": "ok"
+    },
+    {
+      "file": "digital_11.pdf",
+      "category": "digital_pdf",
+      "seconds": 0.002,
+      "error": null,
+      "fields": {},
+      "outcome": "ok"
+    },
+    {
+      "file": "digital_12.pdf",
+      "category": "digital_pdf",
+      "seconds": 0.002,
+      "error": null,
+      "fields": {},
+      "outcome": "ok"
+    },
+    {
+      "file": "digital_13.pdf",
+      "category": "digital_pdf",
+      "seconds": 0.002,
+      "error": null,
+      "fields": {},
+      "outcome": "ok"
+    },
+    {
+      "file": "digital_14.pdf",
+      "category": "digital_pdf",
+      "seconds": 0.002,
+      "error": null,
+      "fields": {},
+      "outcome": "ok"
+    },
+    {
+      "file": "batch_multi_invoice.pdf",
+      "category": "digital_pdf_multi",
+      "seconds": 0.004,
+      "error": null,
+      "fields": {},
+      "outcome": "ok"
+    },
+    {
+      "file": "scan_medium_00.png",
+      "category": "scanned_png",
+      "seconds": 0.453,
+      "error": null,
+      "fields": {},
+      "outcome": "ok"
+    },
+    {
+      "file": "scan_medium_01.png",
+      "category": "scanned_png",
+      "seconds": 0.369,
+      "error": null,
+      "fields": {},
+      "outcome": "ok"
+    },
+    {
+      "file": "scan_medium_02.png",
+      "category": "scanned_png",
+      "seconds": 0.418,
+      "error": null,
+      "fields": {
+        "INV01147": {
+          "invoice_number": {
+            "expected": "INV01147",
+            "got": "INVO1147"
+          }
+        }
+      },
+      "outcome": "ok"
+    },
+    {
+      "file": "scan_medium_03.png",
+      "category": "scanned_png",
+      "seconds": 0.383,
+      "error": null,
+      "fields": {},
+      "outcome": "ok"
+    },
+    {
+      "file": "scan_medium_04.png",
+      "category": "scanned_png",
+      "seconds": 0.328,
+      "error": null,
+      "fields": {
+        "INV01161": {
+          "invoice_number": {
+            "expected": "INV01161",
+            "got": "INVO1161"
+          }
+        }
+      },
+      "outcome": "ok"
+    },
+    {
+      "file": "scan_medium_05.png",
+      "category": "scanned_png",
+      "seconds": 0.325,
+      "error": null,
+      "fields": {},
+      "outcome": "ok"
+    },
+    {
+      "file": "scan_light_06.jpg",
+      "category": "scanned_jpg",
+      "seconds": 0.343,
+      "error": null,
+      "fields": {},
+      "outcome": "ok"
+    },
+    {
+      "file": "scan_light_07.jpg",
+      "category": "scanned_jpg",
+      "seconds": 0.357,
+      "error": null,
+      "fields": {
+        "INV01182": {
+          "invoice_number": {
+            "expected": "INV01182",
+            "got": "INVO1182"
+          }
+        }
+      },
+      "outcome": "ok"
+    },
+    {
+      "file": "scan_medium_08.jpg",
+      "category": "scanned_jpg",
+      "seconds": 0.331,
+      "error": null,
+      "fields": {},
+      "outcome": "ok"
+    },
+    {
+      "file": "scan_medium_09.jpg",
+      "category": "scanned_jpg",
+      "seconds": 0.296,
+      "error": null,
+      "fields": {},
+      "outcome": "ok"
+    },
+    {
+      "file": "scan_medium_10.tiff",
+      "category": "scanned_tiff",
+      "seconds": 0.301,
+      "error": null,
+      "fields": {},
+      "outcome": "ok"
+    },
+    {
+      "file": "scan_medium_11.tiff",
+      "category": "scanned_tiff",
+      "seconds": 0.361,
+      "error": null,
+      "fields": {},
+      "outcome": "ok"
+    },
+    {
+      "file": "scan_medium_12.tiff",
+      "category": "scanned_tiff",
+      "seconds": 0.34,
+      "error": null,
+      "fields": {},
+      "outcome": "ok"
+    },
+    {
+      "file": "scan_heavy_13.png",
+      "category": "scanned_png",
+      "seconds": 0.347,
+      "error": null,
+      "fields": {
+        "BL/2026/1224": {
+          "customer_name": {
+            "expected": "Contoso Pharmaceuticals",
+            "got": "contoso pharmaceuticais"
+          }
+        }
+      },
+      "outcome": "ok"
+    },
+    {
+      "file": "scan_heavy_14.png",
+      "category": "scanned_png",
+      "seconds": 0.343,
+      "error": null,
+      "fields": {},
+      "outcome": "ok"
+    },
+    {
+      "file": "scan_heavy_15.png",
+      "category": "scanned_png",
+      "seconds": 0.31,
+      "error": null,
+      "fields": {
+        "BL/2026/1238": {
+          "customer_name": {
+            "expected": "Initech Holdings",
+            "got": "tinitech holdings"
+          }
+        }
+      },
+      "outcome": "ok"
+    },
+    {
+      "file": "scan_heavy_16.jpg",
+      "category": "scanned_jpg",
+      "seconds": 0.272,
+      "error": null,
+      "fields": {
+        "BL/2026/1245": {
+          "supplier_name": {
+            "expected": "Meghna Steel Works",
+            "got": "meghna steet works"
+          }
+        }
+      },
+      "outcome": "ok"
+    },
+    {
+      "file": "scan_heavy_17.jpg",
+      "category": "scanned_jpg",
+      "seconds": 0.32,
+      "error": null,
+      "fields": {
+        "BL/2026/1252": {
+          "total": {
+            "expected": "5782.04",
+            "got": null
+          }
+        }
+      },
+      "outcome": "ok"
+    },
+    {
+      "file": "scanned_pdf_light_00.pdf",
+      "category": "scanned_pdf",
+      "seconds": 0.458,
+      "error": null,
+      "fields": {},
+      "outcome": "ok"
+    },
+    {
+      "file": "scanned_pdf_medium_01.pdf",
+      "category": "scanned_pdf",
+      "seconds": 0.475,
+      "error": null,
+      "fields": {},
+      "outcome": "ok"
+    },
+    {
+      "file": "scanned_pdf_medium_02.pdf",
+      "category": "scanned_pdf",
+      "seconds": 0.468,
+      "error": null,
+      "fields": {},
+      "outcome": "ok"
+    },
+    {
+      "file": "scanned_pdf_heavy_03.pdf",
+      "category": "scanned_pdf",
+      "seconds": 0.511,
+      "error": null,
+      "fields": {
+        "INV01280": {
+          "invoice_number": {
+            "expected": "INV01280",
+            "got": "INVO1280"
+          }
+        }
+      },
+      "outcome": "ok"
+    },
+    {
+      "file": "invoice_sheet_00.xlsx",
+      "category": "xlsx_single",
+      "seconds": 0.057,
+      "error": null,
+      "fields": {},
+      "outcome": "ok"
+    },
+    {
+      "file": "invoice_sheet_01.xlsx",
+      "category": "xlsx_single",
+      "seconds": 0.004,
+      "error": null,
+      "fields": {},
+      "outcome": "ok"
+    },
+    {
+      "file": "invoice_sheet_02.xlsx",
+      "category": "xlsx_single",
+      "seconds": 0.004,
+      "error": null,
+      "fields": {},
+      "outcome": "ok"
+    },
+    {
+      "file": "invoice_sheet_03.xlsx",
+      "category": "xlsx_single",
+      "seconds": 0.004,
+      "error": null,
+      "fields": {},
+      "outcome": "ok"
+    },
+    {
+      "file": "register_q1.xlsx",
+      "category": "xlsx_register",
+      "seconds": 0.005,
+      "error": null,
+      "fields": {},
+      "outcome": "ok"
+    },
+    {
+      "file": "register_legacy.xls",
+      "category": "xls_register",
+      "seconds": 0.01,
+      "error": null,
+      "fields": {},
+      "outcome": "ok"
+    },
+    {
+      "file": "invoice_00.csv",
+      "category": "csv_single",
+      "seconds": 0.001,
+      "error": null,
+      "fields": {},
+      "outcome": "ok"
+    },
+    {
+      "file": "invoice_01.csv",
+      "category": "csv_single",
+      "seconds": 0.001,
+      "error": null,
+      "fields": {},
+      "outcome": "ok"
+    },
+    {
+      "file": "invoice_02.csv",
+      "category": "csv_single",
+      "seconds": 0.0,
+      "error": null,
+      "fields": {},
+      "outcome": "ok"
+    },
+    {
+      "file": "register_export.csv",
+      "category": "csv_register",
+      "seconds": 0.001,
+      "error": null,
+      "fields": {},
+      "outcome": "ok"
+    },
+    {
+      "file": "corrupted_truncated.pdf",
+      "category": "corrupted",
+      "seconds": 0.001,
+      "error": "PDF has no pages",
+      "fields": {},
+      "outcome": "failed as expected"
+    },
+    {
+      "file": "corrupted_fake.png",
+      "category": "corrupted",
+      "seconds": 0.015,
+      "error": "Cannot decode image: cannot identify image file '/home/user/doc-intel/evaluation/dataset/corrupted_fake.png'",
+      "fields": {},
+      "outcome": "failed as expected"
+    },
+    {
+      "file": "corrupted_broken.xlsx",
+      "category": "corrupted",
+      "seconds": 0.0,
+      "error": "File content does not match its .xlsx extension (detected: zip)",
+      "fields": {},
+      "outcome": "failed as expected"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+# Versions pinned to the set the test suite was run against.
+fastapi==0.168.0
+uvicorn[standard]==0.56.0
+python-multipart==0.0.34
+pydantic==2.14.4
+pydantic-settings==2.16.4
+SQLAlchemy==2.1.10
+psycopg[binary]==3.3.10
+pgvector==0.5.1
+redis==8.2.0
+rq==3.1.0
+httpx==0.29.0
+# Document processing
+pymupdf==2.2
+opencv-python-headless==5.1.0.95
+pytesseract==0.3.13
+pillow==13.0.0
+numpy==2.5.5
+pandas==3.1.2
+openpyxl==3.1.5
+xlrd==2.0.2
+python-dateutil==4.0.0
+rapidfuzz==3.14.7

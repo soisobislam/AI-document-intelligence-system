@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.venv/
+node_modules/
+.next/
+frontend/next-env.d.ts
+*.tsbuildinfo
+evaluation/dataset/
